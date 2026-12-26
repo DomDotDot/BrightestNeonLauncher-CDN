@@ -2,7 +2,7 @@
   "id": "semitone-resonance",
   "title": "The Brightest Neon — Semitone Resonance",
   "short_title": "Semitone Resonance",
-  "latest_version": "0.8.16",
+  "latest_version": "0.8.22",
   "executable": "DoctorNeonPrototype.exe",
   "install_dir": "SemitoneResonance",
   "icon_url": "https://raw.githubusercontent.com/DomDotDot/BrightestNeonLauncher-CDN/main/games/semitone-resonance/icon.png",
@@ -10,7 +10,7 @@
   "background_url": "https://raw.githubusercontent.com/DomDotDot/BrightestNeonLauncher-CDN/main/games/semitone-resonance/background.jpg",
   "banner_url": "https://raw.githubusercontent.com/DomDotDot/BrightestNeonLauncher-CDN/main/games/semitone-resonance/banner.png",
   "download_url_template": "https://github.com/DomDotDot/DoctorNeonPrototype/releases/download/v{version}/DoctorNeonPrototype-{version}-stable-win.zip",
-  "sha256": "",
+  "sha256": "21a1e420c27ab015e6021bad8df5c0c6e62d209b53148f5fe3e2b3eb2ba47eeb",
   "content_warning_url_ru": "https://raw.githubusercontent.com/DomDotDot/BrightestNeonLauncher-CDN/main/games/semitone-resonance/warning_ru.txt",
   "content_warning_url_en": "https://raw.githubusercontent.com/DomDotDot/BrightestNeonLauncher-CDN/main/games/semitone-resonance/warning_en.txt",
   "dlc": [
@@ -20,8 +20,8 @@
       "title_en": "Full Asset Pack",
       "desc": "Звуки, музыка и озвучка",
       "desc_en": "Sound, music and voice acting",
-      "download_url": "https://github.com/DomDotDot/DoctorNeonPrototype/releases/download/v0.7.3/assets.zip",
-      "sha256": "18b9b966c2acac4e3bb4c72e27c563f4979fe4491c1b7f49a7dc7bf86c2ef8a1",
+      "download_url": "https://github.com/DomDotDot/DoctorNeonPrototype/releases/download/v0.8.22/assets.zip",
+      "sha256": "00f17c55ac3dc9572b30fb7432e3f4fe0105cc2ea2e420731650403f4dc4ac55",
       "manifest_file": "dlc_manifest.json",
       "size_mb": 234
     }
